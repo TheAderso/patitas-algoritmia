@@ -1,0 +1,14 @@
+{
+  "name": "patitas-algoritmia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Patitas - Algoritmia 2, Semana 2",
+  "scripts": {
+    "v01": "node dia1-lista.js",
+    "v02": "node dia2-recepcion.js",
+    "v10": "node dia3-recursion.js",
+    "start": "node dia1-lista.js && node dia2-recepcion.js && node dia3-recursion.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
